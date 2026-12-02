@@ -1,0 +1,12 @@
+# Build JupyterLite
+dist/
+_output/
+.jupyterlite.doit.db
+
+# Divers
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+
+# Examen caché : jamais versionné avant le jour J (voir publier_examen.sh)
+examen_cache/
